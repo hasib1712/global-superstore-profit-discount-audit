@@ -135,10 +135,13 @@ Between 2011 and 2014, Global Superstore nearly doubled its annual revenue from 
 
 * **Insight:** Average profit per item stays positive between **0%** and **20%** (`0.20`), crosses the **$0** break-even line right around **25%** (`0.25–0.27`), and remains permanently negative at every tier above it—plunging past **-$500** at a **57%** discount and bottoming out at **-$1,537** per item at **85%** off.
 
+### 8. Discount Impact on Profit & Profit Margin
 
+<img width="851" height="686" alt="image" src="https://github.com/user-attachments/assets/4340d6b2-4f68-4c23-98fb-7f99963d7950" />
+
+* **Insight:** While annual sales and net profit nearly doubled from 2011 to 2014 (reaching ~$4.3M and ~$504K), capping discounts at 20% is critical—any discount above that threshold flips average order profitability from a $43+ gain into a $45–$90 loss.
 
 ---
-
 ## Conclusion & Actionable Recommendations
 
 1. **Enforce a 20% Promotional Discount Cap:** Because discounts above **20%–25%** push average order profit permanently below zero without increasing unit volume, standard sales promotions should be capped at **15%–20%**. Require manager approval for any discount above **20%**.
